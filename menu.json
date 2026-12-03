@@ -1,31 +1,7 @@
 {
-  "semaine": "2026-11-23",
+  "semaine": "2026-11-30",
   "exemple": false,
   "jours": {
-    "2026-11-23": {
-      "souper": "Poêlée de bœuf haché aux champignons et carottes, riz",
-      "note": "Un des deux paquets de bœuf du panier; 1 thermos mardi"
-    },
-    "2026-11-24": {
-      "souper": "Soupe-repas au poulet, légumes et coudes",
-      "note": "Poulet du frigo; Instant Pot; coudes cuits à part; courge poivrée de la maison; 1 thermos mercredi"
-    },
-    "2026-11-25": {
-      "souper": "Hauts de cuisse de poulet braisés à la tomate, patates douces et riz",
-      "note": "Instant Pot; pas épicé; 3 thermos jeudi"
-    },
-    "2026-11-26": {
-      "souper": "Pâté chinois de Salomé",
-      "note": "2e moitié du bœuf; sans Worcestershire; 3 thermos vendredi"
-    },
-    "2026-11-27": {
-      "souper": "Filet de porc à l'érable, patates douces et salade de chou",
-      "note": "Souper de réserve; filet du congélateur (décongeler la veille)"
-    },
-    "2026-11-29": {
-      "souper": "Poulet rôti aux herbes, riz pilaf, brocoli et carottes",
-      "note": "2 poulets entiers; carcasses → bouillon maison; réserver ≈600 g de poulet pour le ragoût de lundi; 3 thermos lundi"
-    },
     "2026-11-30": {
       "souper": "Ragoût de poulet aux poireaux, carottes et pommes de terre",
       "note": "Instant Pot; restes du poulet rôti de dimanche (≈600 g); poireaux du congélateur; 1 thermos mardi"
@@ -45,6 +21,30 @@
     "2026-12-04": {
       "souper": "Galettes de thon et pommes de terre, salade de chou",
       "note": "Souper de réserve; friteuse à air; thon en conserve + œufs Costco"
+    },
+    "2026-12-06": {
+      "souper": "Poulet crémeux aux champignons, riz et brocoli",
+      "note": "Cuire 4 tasses de riz : en garder ≈4 tasses cuites pour mardi; garder ≈700 g de poulet cru pour mardi; 3 thermos lundi"
+    },
+    "2026-12-07": {
+      "souper": "Dhal doux de lentilles rouges et patates douces, riz et brocoli",
+      "note": "Instant Pot; sans viande, sans ail, pas épicé; 1 thermos mardi"
+    },
+    "2026-12-08": {
+      "souper": "Riz frit au poulet, œufs, petits pois et carottes",
+      "note": "Riz cuit dimanche + 2e paquet de poulet; sauce soya seulement; 1 thermos mercredi"
+    },
+    "2026-12-09": {
+      "souper": "Chaudrée de truite, poireaux, maïs et pommes de terre",
+      "note": "Décongeler la truite mardi soir; poireaux du congélateur; Instant Pot; 3 thermos jeudi"
+    },
+    "2026-12-10": {
+      "souper": "Sloppy Joe French's sur pains à hamburger, crudités",
+      "note": "Décongeler le bœuf haché mercredi soir; portion de Marion retirée avant le sachet (ail); 3 thermos vendredi"
+    },
+    "2026-12-11": {
+      "souper": "Spaghetti à la bolognaise du congélateur, salade de concombre",
+      "note": "Souper de réserve; décongeler la bolognaise jeudi soir"
     }
   }
 }
