@@ -1,31 +1,7 @@
 {
-  "semaine": "2026-11-30",
+  "semaine": "2026-12-07",
   "exemple": false,
   "jours": {
-    "2026-11-30": {
-      "souper": "Ragoût de poulet aux poireaux, carottes et pommes de terre",
-      "note": "Instant Pot; restes du poulet rôti de dimanche (≈600 g); poireaux du congélateur; 1 thermos mardi"
-    },
-    "2026-12-01": {
-      "souper": "Bols de poulet teriyaki, riz, brocoli et chou",
-      "note": "Teriyaki maison sans ail; ≈450 g de hauts de cuisse format club; 1 thermos mercredi"
-    },
-    "2026-12-02": {
-      "souper": "Truite à l'érable, pommes de terre rôties et petits pois",
-      "note": "Décongeler la truite mardi soir; pas épicé; 3 thermos jeudi"
-    },
-    "2026-12-03": {
-      "souper": "Chili doux au poulet, haricots rouges et maïs, riz",
-      "note": "Reste des hauts de cuisse; sans ail ni poudre de chili; 3 thermos vendredi"
-    },
-    "2026-12-04": {
-      "souper": "Galettes de thon et pommes de terre, salade de chou",
-      "note": "Souper de réserve; friteuse à air; thon en conserve + œufs Costco"
-    },
-    "2026-12-06": {
-      "souper": "Poulet crémeux aux champignons, riz et brocoli",
-      "note": "Cuire 4 tasses de riz : en garder ≈4 tasses cuites pour mardi; garder ≈700 g de poulet cru pour mardi; 3 thermos lundi"
-    },
     "2026-12-07": {
       "souper": "Dhal doux de lentilles rouges et patates douces, riz et brocoli",
       "note": "Instant Pot; sans viande, sans ail, pas épicé; 1 thermos mardi"
@@ -45,6 +21,30 @@
     "2026-12-11": {
       "souper": "Ragoût de porc en cubes aux carottes, riz et salade",
       "note": "Souper de réserve; décongeler 2 sacs de porc en cubes jeudi soir; recette pour 4"
+    },
+    "2026-12-13": {
+      "souper": "Porc à l'érable à la friteuse à air, pommes de terre rôties et choux de Bruxelles",
+      "note": "2 adultes, recette pour 4 (2 lunchs adultes lundi); décongeler 1 sac de cubes de porc samedi soir; pas de thermos lundi"
+    },
+    "2026-12-14": {
+      "souper": "Mijoté de porc façon cassoulet, haricots blancs, poireaux et carottes, pain",
+      "note": "Instant Pot; 2e sac de porc (décongeler dimanche soir) + poireaux du congélateur; sans ail; 1 thermos mardi"
+    },
+    "2026-12-15": {
+      "souper": "Bols de bœuf haché « burrito » doux : riz, haricots noirs, maïs, fromage et yogourt grec",
+      "note": "≈450 g du bœuf format club (congeler le reste pour jeudi); cumin et paprika doux, pas piquant; 1 thermos mercredi"
+    },
+    "2026-12-16": {
+      "souper": "Poisson blanc teriyaki maison, riz, brocoli et carottes",
+      "note": "Filets SeaQuest nature, décongeler mardi soir; teriyaki maison sans ail; 3 thermos jeudi"
+    },
+    "2026-12-17": {
+      "souper": "Pâté chinois de Salomé",
+      "note": "Bœuf haché (décongeler mercredi soir), oignons, maïs, purée de Russet; pas d'ail; 3 thermos vendredi"
+    },
+    "2026-12-18": {
+      "souper": "Frittata aux pommes de terre, oignon et cheddar, crudités",
+      "note": "Souper de réserve; œufs Sans Nom, reste des Russet et du fromage"
     }
   }
 }
