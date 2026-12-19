@@ -1,31 +1,7 @@
 {
-  "semaine": "2026-12-07",
+  "semaine": "2026-12-14",
   "exemple": false,
   "jours": {
-    "2026-12-07": {
-      "souper": "Dhal doux de lentilles rouges et patates douces, riz et brocoli",
-      "note": "Instant Pot; sans viande, sans ail, pas épicé; 1 thermos mardi"
-    },
-    "2026-12-08": {
-      "souper": "Riz frit au poulet, œufs, petits pois et carottes",
-      "note": "Riz cuit dimanche + 2e paquet de poulet; sauce soya seulement; 1 thermos mercredi"
-    },
-    "2026-12-09": {
-      "souper": "Gratin de macaroni au fromage (poireaux fondus dans la sauce)",
-      "note": "Pâtes courtes (pas de spaghetti); poireaux du congélateur hachés et fondus dans la béchamel; 3 thermos jeudi"
-    },
-    "2026-12-10": {
-      "souper": "Sloppy Joe French's sur pains à hamburger, crudités",
-      "note": "Décongeler le bœuf haché mercredi soir; portion de Marion retirée avant le sachet (ail); 3 thermos vendredi"
-    },
-    "2026-12-11": {
-      "souper": "Ragoût de porc en cubes aux carottes, riz et salade",
-      "note": "Souper de réserve; décongeler 2 sacs de porc en cubes jeudi soir; recette pour 4"
-    },
-    "2026-12-13": {
-      "souper": "Porc à l'érable à la friteuse à air, pommes de terre rôties et choux de Bruxelles",
-      "note": "2 adultes, recette pour 4 (2 lunchs adultes lundi); décongeler 1 sac de cubes de porc samedi soir; pas de thermos lundi"
-    },
     "2026-12-14": {
       "souper": "Mijoté de porc façon cassoulet, haricots blancs, poireaux et carottes, pain",
       "note": "Instant Pot; 2e sac de porc (décongeler dimanche soir) + poireaux du congélateur; sans ail; 1 thermos mardi"
@@ -45,6 +21,22 @@
     "2026-12-18": {
       "souper": "Frittata aux pommes de terre, oignon et cheddar, crudités",
       "note": "Souper de réserve; œufs Sans Nom, reste des Russet et du fromage"
+    },
+    "2026-12-20": {
+      "souper": "Bols de poulet teriyaki maison, riz, brocoli et carottes",
+      "note": "Doux (Rosalie là); 5 personnes; ≈5 poitrines du congélateur, décongeler la veille; aucun thermos (congés des Fêtes dès le 21 déc.)"
+    },
+    "2026-12-21": {
+      "souper": "Gratin de gemelli au thon, petits pois et fromage",
+      "note": "3 personnes (Rosalie absente, version relevée permise); gemelli, thon et pois du garde-manger; sans ail; aucun thermos (congés des Fêtes)"
+    },
+    "2026-12-22": {
+      "souper": "Haricots blancs mijotés aux tomates, champignons et pommes de terre, riz (sans viande)",
+      "note": "3 personnes (Rosalie absente, version relevée permise); Instant Pot; haricots blancs et tomates du garde-manger; aucun thermos (congés des Fêtes)"
+    },
+    "2026-12-23": {
+      "souper": "Poisson blanc du congélateur à l'érable, pommes de terre rôties et carottes",
+      "note": "Doux (Rosalie là); 5 personnes; 2–3 paquets SeaQuest du congélateur, décongeler mardi soir; aucun thermos (congés des Fêtes)"
     }
   }
 }
