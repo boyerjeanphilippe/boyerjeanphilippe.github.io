@@ -1,31 +1,7 @@
 {
-  "semaine": "2026-12-14",
+  "semaine": "2026-12-21",
   "exemple": false,
   "jours": {
-    "2026-12-14": {
-      "souper": "Mijoté de porc façon cassoulet, haricots blancs, poireaux et carottes, pain",
-      "note": "Instant Pot; 2e sac de porc (décongeler dimanche soir) + poireaux du congélateur; sans ail; 1 thermos mardi"
-    },
-    "2026-12-15": {
-      "souper": "Bols de bœuf haché « burrito » doux : riz, haricots noirs, maïs, fromage et yogourt grec",
-      "note": "≈450 g du bœuf format club (congeler le reste pour jeudi); cumin et paprika doux, pas piquant; 1 thermos mercredi"
-    },
-    "2026-12-16": {
-      "souper": "Poisson blanc teriyaki maison, riz, brocoli et carottes",
-      "note": "Filets SeaQuest nature, décongeler mardi soir; teriyaki maison sans ail; 3 thermos jeudi"
-    },
-    "2026-12-17": {
-      "souper": "Pâté chinois de Salomé",
-      "note": "Bœuf haché (décongeler mercredi soir), oignons, maïs, purée de Russet; pas d'ail; 3 thermos vendredi"
-    },
-    "2026-12-18": {
-      "souper": "Frittata aux pommes de terre, oignon et cheddar, crudités",
-      "note": "Souper de réserve; œufs Sans Nom, reste des Russet et du fromage"
-    },
-    "2026-12-20": {
-      "souper": "Poisson blanc au poivre citronné, pommes de terre rôties et brocoli",
-      "note": "Doux (Rosalie là); 5 personnes; recette au poivre citronné de Jean-Philippe; 2–3 paquets SeaQuest du congélateur, décongeler samedi soir; aucun thermos (congés des Fêtes dès le 21 déc.)"
-    },
     "2026-12-21": {
       "souper": "Gratin de gemelli au thon, petits pois et fromage",
       "note": "3 personnes (Rosalie absente, version relevée permise); gemelli, thon et pois du garde-manger; sans ail; aucun thermos (congés des Fêtes)"
@@ -37,6 +13,30 @@
     "2026-12-23": {
       "souper": "Jambonneau fumé glacé à l'érable et à l'orange, pommes de terre rôties et chou vert poêlé",
       "note": "Doux (Rosalie là); 5 personnes; seul souper de porc de la semaine; sans poulet, poisson, haricots ni pâtes; aucun thermos (congés des Fêtes)"
+    },
+    "2026-12-27": {
+      "souper": "Rôti de demi-longe de porc épicé (paprika fumé et cumin), pommes de terre rôties et chou vert poêlé",
+      "note": "2 adultes (4 portions cuites; alternance à confirmer); relevé permis (Rosalie absente); sans ail ni moutarde; 0 thermos (congé des Fêtes)"
+    },
+    "2026-12-28": {
+      "souper": "Poitrines de poulet épicées aux champignons, poivrons et riz",
+      "note": "3 personnes (Salomé; Rosalie absente — poulet et relevé permis); décongeler ≈3 poitrines du congélateur dimanche soir; sans ail ni moutarde; 0 thermos"
+    },
+    "2026-12-29": {
+      "souper": "Bols de bœuf haché épicé façon asiatique, chou vert, légumes et riz",
+      "note": "3 personnes (Salomé; Rosalie absente — relevé permis); 1 paquet bœuf haché 450 g; sans ail ni moutarde; 0 thermos"
+    },
+    "2026-12-30": {
+      "souper": "Crevettes sautées douces au beurre citronné et herbes, pâtes et légumes vapeur",
+      "note": "5 personnes (doux, sans poulet — Rosalie là); décongeler 2 paquets crevettes SeaQuest mardi soir; moitié des pâtes Sans Nom 900 g; sans ail; 0 thermos"
+    },
+    "2026-12-31": {
+      "souper": "Sloppy Joe French's de Louis sur pains à hamburger, quartiers de pommes de terre et crudités",
+      "note": "5 personnes (doux, sans poulet — veille du Jour de l'An!); 2 paquets bœuf haché 450 g; mettre de côté la portion de Marion avant le sachet French's (assaisonner sans ail); 0 thermos"
+    },
+    "2027-01-01": {
+      "souper": "Spaghetti sauce bolognaise maison douce au bœuf haché et fromage gratiné",
+      "note": "Souper de réserve (5 personnes, doux, sans poulet); 4e paquet bœuf haché 450 g + reste des pâtes Sans Nom + tomates Unico + fromage; sans ail ni moutarde"
     }
   }
 }
