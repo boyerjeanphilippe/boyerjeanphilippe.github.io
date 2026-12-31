@@ -1,23 +1,7 @@
 {
-  "semaine": "2026-12-21",
+  "semaine": "2026-12-28",
   "exemple": false,
   "jours": {
-    "2026-12-21": {
-      "souper": "Gratin de gemelli au thon, petits pois et fromage",
-      "note": "3 personnes (Rosalie absente, version relevée permise); gemelli, thon et pois du garde-manger; sans ail; aucun thermos (congés des Fêtes)"
-    },
-    "2026-12-22": {
-      "souper": "Sauté de poulet épicé aux champignons, brocoli et carottes (sur riz)",
-      "note": "2 adultes + Salomé (3 portions, 0 thermos — congé des Fêtes). Rosalie absente : poulet et version relevée permis."
-    },
-    "2026-12-23": {
-      "souper": "Jambonneau fumé glacé à l'érable et à l'orange, pommes de terre rôties et chou vert poêlé",
-      "note": "Doux (Rosalie là); 5 personnes; seul souper de porc de la semaine; sans poulet, poisson, haricots ni pâtes; aucun thermos (congés des Fêtes)"
-    },
-    "2026-12-27": {
-      "souper": "Dhal de lentilles corail épicé (vraie version), riz et légumes",
-      "note": "2 adultes (4 portions cuites; alternance à confirmer); sans viande; relevé permis (Rosalie absente); sans ail, sans moutarde ni haricots; 0 thermos (congé des Fêtes)"
-    },
     "2026-12-28": {
       "souper": "Poitrines de poulet épicées aux champignons, poivrons et riz",
       "note": "3 personnes (Salomé; Rosalie absente — poulet et relevé permis); décongeler ≈3 poitrines du congélateur dimanche soir; sans ail ni moutarde; 0 thermos"
@@ -30,9 +14,37 @@
       "souper": "Crevettes sautées douces au beurre citronné et herbes, pâtes et légumes vapeur",
       "note": "5 personnes (doux, sans poulet — Rosalie là); décongeler 2 paquets crevettes SeaQuest mardi soir; moitié des pâtes Sans Nom 900 g; sans ail; 0 thermos"
     },
+    "2026-12-31": {
+      "souper": "Sloppy Joe French's de Louis sur pains à hamburger, quartiers de pommes de terre et crudités",
+      "note": "5 personnes; doux, sans poulet; sans ail ni moutarde; 0 thermos"
+    },
     "2027-01-01": {
       "souper": "Spaghetti sauce bolognaise maison douce au bœuf haché et fromage gratiné",
       "note": "Souper de réserve (5 personnes, doux, sans poulet); 4e paquet bœuf haché 450 g + reste des pâtes Sans Nom + tomates Unico + fromage; sans ail ni moutarde"
+    },
+    "2027-01-03": {
+      "souper": "Ragoût de porc effiloché doux à l’Instant Pot, poireaux, carottes et riz",
+      "note": "5 personnes (à confirmer); doux, sans poulet; 0 thermos (lundi 4 janv. : journée pédagogique); congeler la portion de vendredi"
+    },
+    "2027-01-04": {
+      "souper": "Pâtes courtes au poulet cacciatore très relevé, champignons et brocoli",
+      "note": "3 personnes; décongeler ≈3 poitrines de poulet dimanche soir; relevé (Rosalie absente); 1 thermos mardi"
+    },
+    "2027-01-05": {
+      "souper": "Bols de porc effiloché très épicé façon mexicaine, riz, chou et carottes",
+      "note": "3 personnes; porc cuit dimanche; décongeler le poisson ce soir; sans haricots; 1 thermos mercredi"
+    },
+    "2027-01-06": {
+      "souper": "Poisson blanc doux à la tomate et aux herbes, riz et brocoli",
+      "note": "5 personnes; doux, sans poulet; décongeler le bœuf ce soir; 3 thermos jeudi"
+    },
+    "2027-01-07": {
+      "souper": "Pâté chinois de Salomé",
+      "note": "5 personnes; bœuf haché, oignons, maïs et purée de Russet; doux, sans ail; 3 thermos vendredi"
+    },
+    "2027-01-08": {
+      "souper": "Pâtes courtes au porc effiloché, sauce tomate très épicée, chou et légumes",
+      "note": "Souper de réserve; 3 personnes (à confirmer); décongeler le porc jeudi soir si nécessaire; 0 thermos"
     }
   }
 }
